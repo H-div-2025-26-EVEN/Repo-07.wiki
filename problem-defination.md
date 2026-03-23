@@ -34,7 +34,8 @@ Develop a portable V2V communication system that enables real-time distance meas
 Step 1: Prepare a list of design functions
           Table 5: Identified Functions
 
-<img width="482" height="198" alt="image" src="https://github.com/user-attachments/assets/919b15ed-25d4-4472-ab37-adee45a5ece9" />
+<img width="541" height="248" alt="image" src="https://github.com/user-attachments/assets/76a35d25-f2b4-4f3e-b2c7-e431b1a2c05e" />
+
 
 # Problem definition version 1.3 :-
 
