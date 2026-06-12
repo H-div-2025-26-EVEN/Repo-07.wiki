@@ -1,6 +1,82 @@
-* 8. Sustainability Calculations
+** 8.1 Introduction
 
-** 8.1 Calculations
+Sustainability calculation is used to estimate the environmental impact of the materials and components used in the Zombie Maze Bot project.
+
+Our project contains both mechanical materials and electronic components. The mechanical part includes the foam board maze, nylon rods, L-shape steel clips, nuts and screws. The bot and automation part includes the 2WD car kit, BO motors, ESP32 boards, L298N motor driver, ultrasonic sensor, SG90 servo motors, breadboard, jumper wires, 12V power bank and external 5V adapter.
+
+The main aim of this section is to calculate the approximate embodied energy of the complete project and identify possible sustainable alternatives.
+
+---
+
+** 8.2 Project Material Scope
+
+The complete Zombie Maze Bot project is divided into two main sections.
+
+| Sl.No | Section | Materials / Components Included |
+|-
+| 1 | Maze structure | Foam board, nylon rod stands, L-shape clips, nuts and screws |
+| 2 | Bot and electronics | 2WD car chassis, BO motors, ESP32 boards, L298N driver, ultrasonic sensor, SG90 servo motors, breadboard, wires, power bank and adapter |
+
+---
+
+** 8.3 Basis of Calculation
+
+The Zombie Maze Bot contains both structural materials and electronic components. Therefore, two different calculation methods are used.
+
+| Material Category | Calculation Method |
+|-
+| Maze structural materials | Total Embodied Energy = Volume x Unit Embodied Energy |
+| Bot and electronic components | Total Embodied Energy = Mass x Unit Embodied Energy |
+
+For flat maze materials:
+
+#+BEGIN_EXAMPLE
+Volume = Quantity x Length x Width x Thickness
+#+END_EXAMPLE
+
+For cylindrical nylon rods:
+
+#+BEGIN_EXAMPLE
+Volume = Quantity x pi x r^2 x Length
+#+END_EXAMPLE
+
+For bot and electronic components:
+
+#+BEGIN_EXAMPLE
+Total Embodied Energy = Mass x Unit Embodied Energy
+#+END_EXAMPLE
+
+Note: The embodied energy values for electronic components are approximate project estimation values. These values may vary depending on manufacturing method, material quality and component type.
+
+---
+
+** 8.4 Complete List of Materials Used
+
+| Sl.No | Material / Component | Used In | Purpose |
+|-
+| 1 | Foam board for maze base | Maze structure | Main base for maze |
+| 2 | Foam board for maze border | Maze structure | Side walls and borders |
+| 3 | Nylon rod stands | Maze structure | Support and height stability |
+| 4 | L-shape steel clips | Maze structure | Fixing maze borders |
+| 5 | Nuts and screws | Maze structure | Mechanical fastening |
+| 6 | 2WD car chassis | Bot section | Bot body |
+| 7 | BO motors with wheels | Bot section | Bot movement |
+| 8 | ESP32 for bot control | Bot section | Mobile webpage control |
+| 9 | ESP32 for maze control | Maze section | Servo gate control |
+| 10 | L298N motor driver | Bot section | Motor direction control |
+| 11 | Ultrasonic sensor | Bot section | Zombie or obstacle detection |
+| 12 | SG90 servo motors | Maze section | Opening zombie gates |
+| 13 | Breadboard | Maze section | Circuit connection |
+| 14 | Jumper and connecting wires | Bot and maze section | Signal and power connection |
+| 15 | 12V power bank | Bot section | Power supply for bot |
+| 16 | External 5V adapter | Maze section | Power supply for servo motors |
+| 17 | Laptop | Control system | Running the zombie mini game |
+| 18 | Mobile phone | Control system | Controlling bot through ESP32 IP webpage |
+| 19 | Electric glue gun | Assembly tool | Fixing lightweight support parts |
+
+---
+
+** 8.5 Maze Structural Material Calculations
 
 | Consumables | Quantity | Length (m) | Width (m) | Thickness (m) | Weight (kg) | Volume (m^3) | Unit Embodied Energy (MJ/m^3) | Total Embodied Energy (MJ) | Reduction if Alternate Material is Used | Alternate Material |
 |-
@@ -11,15 +87,9 @@
 | Nut and screw | 24 | 0.030 | 0.003 | - | - | 0.000034032 | 240 | 0.008168 | 66.6% | Stainless steel |
 | Total |  |  |  |  |  |  |  | 1.543002 | 38% |  |
 
-** 8.2 Formula Used
+---
 
-| Material Type | Formula |
-|-
-| Flat materials such as foam board and steel clips | Volume = Quantity x Length x Width x Thickness |
-| Cylindrical materials such as nylon rods | Volume = Quantity x pi x r^2 x Length |
-| Embodied energy | Total Embodied Energy = Volume x Unit Embodied Energy |
-
-** 8.3 Foam Board for Maze Base Calculation
+** 8.6 Foam Board for Maze Base Calculation
 
 The maze base is made using 2 foam boards of size 60 cm x 60 cm with 10 mm thickness.
 
@@ -43,7 +113,9 @@ Total Embodied Energy = 0.007200 x 180
 Total Embodied Energy = 1.296000 MJ
 #+END_EXAMPLE
 
-** 8.4 Foam Board for Maze Border Calculation
+---
+
+** 8.7 Foam Board for Maze Border Calculation
 
 The maze border is made using 1 foam board of size 60 cm x 60 cm with 3 mm thickness.
 
@@ -67,7 +139,9 @@ Total Embodied Energy = 0.001080 x 180
 Total Embodied Energy = 0.194400 MJ
 #+END_EXAMPLE
 
-** 8.5 Nylon Rod Stand Calculation
+---
+
+** 8.8 Nylon Rod Stand Calculation
 
 The nylon rods are cylindrical. Therefore, the width value represents the diameter of the rod.
 
@@ -99,7 +173,9 @@ Total Embodied Energy = 0.00019625 x 200
 Total Embodied Energy = 0.039250 MJ
 #+END_EXAMPLE
 
-** 8.6 L-shape Steel Clips Calculation
+---
+
+** 8.9 L-shape Steel Clips Calculation
 
 The maze borders are attached using 12 L-shape steel clips.
 
@@ -123,7 +199,9 @@ Total Embodied Energy = 0.0000216 x 240
 Total Embodied Energy = 0.005184 MJ
 #+END_EXAMPLE
 
-** 8.7 Nut and Screw Calculation
+---
+
+** 8.10 Nut and Screw Calculation
 
 The L-shape steel clips are fixed using 24 nuts and screws.
 
@@ -143,7 +221,129 @@ Total Embodied Energy = 0.000034032 x 240
 Total Embodied Energy = 0.008168 MJ
 #+END_EXAMPLE
 
-** 8.8 Total Embodied Energy
+---
+
+** 8.11 Bot and Electronic Component Calculations
+
+For bot and electronic parts, mass-based embodied energy calculation is used.
+
+| Component | Quantity | Approximate Mass (kg) | Unit Embodied Energy (MJ/kg) | Total Embodied Energy (MJ) |
+|-
+| 2WD car chassis | 1 | 0.300 | 100 | 30.000 |
+| BO motors with wheels | 2 | 0.250 | 80 | 20.000 |
+| ESP32 boards | 2 | 0.040 | 500 | 20.000 |
+| L298N motor driver | 1 | 0.035 | 400 | 14.000 |
+| Ultrasonic sensor | 1 | 0.010 | 300 | 3.000 |
+| SG90 servo motors | 3 | 0.027 | 250 | 6.750 |
+| Breadboard | 1 | 0.050 | 100 | 5.000 |
+| Jumper and connecting wires | 1 set | 0.070 | 80 | 5.600 |
+| 12V power bank | 1 | 0.400 | 300 | 120.000 |
+| External 5V adapter | 1 | 0.100 | 250 | 25.000 |
+| Total |  |  |  | 249.350 |
+
+---
+
+** 8.12 Individual Bot and Electronics Calculations
+
+*** 8.12.1 2WD Car Chassis
+
+#+BEGIN_EXAMPLE
+Total Embodied Energy = Mass x Unit Embodied Energy
+
+Total Embodied Energy = 0.300 x 100
+
+Total Embodied Energy = 30.000 MJ
+#+END_EXAMPLE
+
+*** 8.12.2 BO Motors with Wheels
+
+#+BEGIN_EXAMPLE
+Total Embodied Energy = Mass x Unit Embodied Energy
+
+Total Embodied Energy = 0.250 x 80
+
+Total Embodied Energy = 20.000 MJ
+#+END_EXAMPLE
+
+*** 8.12.3 ESP32 Boards
+
+Two ESP32 boards are used in the project. One ESP32 is used for bot control and another ESP32 is used for maze and servo control.
+
+#+BEGIN_EXAMPLE
+Total Mass = 2 x 0.020
+
+Total Mass = 0.040 kg
+
+Total Embodied Energy = 0.040 x 500
+
+Total Embodied Energy = 20.000 MJ
+#+END_EXAMPLE
+
+*** 8.12.4 L298N Motor Driver
+
+#+BEGIN_EXAMPLE
+Total Embodied Energy = 0.035 x 400
+
+Total Embodied Energy = 14.000 MJ
+#+END_EXAMPLE
+
+*** 8.12.5 Ultrasonic Sensor
+
+#+BEGIN_EXAMPLE
+Total Embodied Energy = 0.010 x 300
+
+Total Embodied Energy = 3.000 MJ
+#+END_EXAMPLE
+
+*** 8.12.6 SG90 Servo Motors
+
+Three SG90 servo motors are used for opening three zombie gates.
+
+#+BEGIN_EXAMPLE
+Total Mass = 3 x 0.009
+
+Total Mass = 0.027 kg
+
+Total Embodied Energy = 0.027 x 250
+
+Total Embodied Energy = 6.750 MJ
+#+END_EXAMPLE
+
+*** 8.12.7 Breadboard
+
+#+BEGIN_EXAMPLE
+Total Embodied Energy = 0.050 x 100
+
+Total Embodied Energy = 5.000 MJ
+#+END_EXAMPLE
+
+*** 8.12.8 Jumper and Connecting Wires
+
+#+BEGIN_EXAMPLE
+Total Embodied Energy = 0.070 x 80
+
+Total Embodied Energy = 5.600 MJ
+#+END_EXAMPLE
+
+*** 8.12.9 12V Power Bank
+
+#+BEGIN_EXAMPLE
+Total Embodied Energy = 0.400 x 300
+
+Total Embodied Energy = 120.000 MJ
+#+END_EXAMPLE
+
+*** 8.12.10 External 5V Adapter
+
+#+BEGIN_EXAMPLE
+Total Embodied Energy = 0.100 x 250
+
+Total Embodied Energy = 25.000 MJ
+#+END_EXAMPLE
+
+---
+
+** 8.13 Total Embodied Energy of Maze Structure
 
 | Material | Total Embodied Energy (MJ) |
 |-
@@ -155,110 +355,169 @@ Total Embodied Energy = 0.008168 MJ
 | Total | 1.543002 |
 
 #+BEGIN_EXAMPLE
-Total Embodied Energy = 1.296000 + 0.194400 + 0.039250 + 0.005184 + 0.008168
+Maze Structural Embodied Energy
+= 1.296000 + 0.194400 + 0.039250 + 0.005184 + 0.008168
 
-Total Embodied Energy = 1.543002 MJ
+Maze Structural Embodied Energy = 1.543002 MJ
 #+END_EXAMPLE
 
-** 8.9 Justification for the Material Used
+---
 
-*** 8.9.1 Foam Board
+** 8.14 Total Embodied Energy of Bot and Electronics
 
-Foam board is used as the main material for the maze base and maze borders in our Zombie Maze Bot project.
+| Component Group | Total Embodied Energy (MJ) |
+|-
+| 2WD car chassis | 30.000 |
+| BO motors with wheels | 20.000 |
+| ESP32 boards | 20.000 |
+| L298N motor driver | 14.000 |
+| Ultrasonic sensor | 3.000 |
+| SG90 servo motors | 6.750 |
+| Breadboard | 5.000 |
+| Jumper and connecting wires | 5.600 |
+| 12V power bank | 120.000 |
+| External 5V adapter | 25.000 |
+| Total | 249.350 |
 
-We used two foam boards of size 60 cm x 60 cm with 10 mm thickness for the maze base. For the maze border, we used one foam board of size 60 cm x 60 cm with 3 mm thickness.
+#+BEGIN_EXAMPLE
+Bot and Electronics Embodied Energy
+= 30.000 + 20.000 + 20.000 + 14.000 + 3.000 + 6.750 + 5.000 + 5.600 + 120.000 + 25.000
 
-Foam board was selected because it is lightweight, low cost, easy to cut, easy to shape and suitable for making maze structures. Since our bot moves inside the maze, the maze should be strong enough to guide the bot but also light enough to carry and modify during testing.
+Bot and Electronics Embodied Energy = 249.350 MJ
+#+END_EXAMPLE
 
-Foam board is also useful for student projects because it can be easily joined using clips, nuts, screws and an electric glue gun. It reduces the overall weight of the project compared to wood, metal or acrylic sheets.
+---
 
-Corkboard can be used as an alternate material. On using corkboard, the embodied energy can be reduced by approximately 37.5%.
+** 8.15 Final Total Embodied Energy of Complete Project
 
-*** 8.9.2 Nylon Rod
+| Section | Total Embodied Energy (MJ) |
+|-
+| Maze structural materials | 1.543002 |
+| Bot and electronic components | 249.350 |
+| Final total embodied energy | 250.893002 |
 
-Nylon rods are used as stands for supporting the maze structure.
+#+BEGIN_EXAMPLE
+Final Total Embodied Energy
+= Maze Structural Embodied Energy + Bot and Electronics Embodied Energy
 
-We used 8 small nylon rods of around 5 cm length and 2.5 cm diameter. Nylon rod was selected because it is lightweight, durable, affordable and easy to cut.
+Final Total Embodied Energy
+= 1.543002 + 249.350
 
-In our Zombie Maze Bot, nylon rod stands help to support the maze and maintain proper height and stability. Since the maze contains servo-controlled zombie gates, the base should remain stable when the servo motors rotate.
+Final Total Embodied Energy = 250.893002 MJ
+#+END_EXAMPLE
 
-Nylon rods are useful because they do not add much weight to the model.
+---
 
-Aluminum can be used as an alternate material. By using aluminum, the embodied energy can be reduced by about 25%.
+** 8.16 Materials Not Included in Calculation
 
-*** 8.9.3 L-shape Steel Clips
+Some devices and tools are used during the project but are not included in the embodied energy calculation because they are reusable external devices and are not permanently consumed in the project.
 
-L-shape steel clips are used to attach the foam board borders to the maze base.
+| Item | Reason for Not Including |
+|-
+| Laptop | Already available and used only to run the game |
+| Mobile phone | Already available and used only to control the bot |
+| Electric glue gun | Reusable assembly tool |
+| Software tools | No physical material consumption |
 
-In our project, 12 L-shape steel clips are used for fixing the maze borders properly. These clips provide mechanical support and help the border walls stay in position.
+---
 
-Since the bot moves inside the maze and may touch the side walls, the borders should be fixed strongly. L-shape clips are better than using only glue because they provide better strength and stability.
+** 8.17 Justification for the Material Used
 
-They also help in maintaining the shape of the maze during demonstration.
+*** 8.17.1 Foam Board
+
+Foam board is used as the main material for the maze base and maze borders in the Zombie Maze Bot project.
+
+Two foam boards of size 60 cm x 60 cm with 10 mm thickness are used for the maze base. One foam board of size 60 cm x 60 cm with 3 mm thickness is used for the maze border.
+
+Foam board was selected because it is lightweight, low cost, easy to cut, easy to shape and suitable for making maze structures. Since the bot moves inside the maze, the maze should be strong enough to guide the bot but also light enough to carry and modify during testing.
+
+Corkboard can be used as an alternate material. By using corkboard, the embodied energy can be reduced by approximately 37.5%.
+
+*** 8.17.2 Nylon Rod Stands
+
+Nylon rods are used as stands for supporting the maze structure. Eight nylon rods of approximately 5 cm length and 2.5 cm diameter are used.
+
+Nylon rod is selected because it is lightweight, durable, affordable and easy to cut. The nylon stands help to maintain proper height and stability of the maze structure.
+
+Since the maze contains servo-controlled zombie gates, the structure should remain stable when the servo motors rotate. Aluminum can be used as an alternate material, which can reduce embodied energy by about 25%.
+
+*** 8.17.3 L-shape Steel Clips
+
+L-shape steel clips are used to attach the foam board borders to the maze base. Twelve L-shape steel clips are used in the project.
+
+These clips provide mechanical support and help the border walls stay in position. Since the bot moves inside the maze and may touch the side walls, the borders should be fixed strongly.
 
 Stainless steel or recycled steel can be used as an alternate material. This can reduce embodied energy by around 66.6%.
 
-*** 8.9.4 Nuts and Screws
+*** 8.17.4 Nuts and Screws
 
-Nuts and screws are used for fixing the L-shape steel clips to the maze base and borders.
+Nuts and screws are used for fixing the L-shape steel clips to the maze base and borders. Twenty-four nuts and screws are used.
 
-In our project, 24 nuts and screws are used. They provide a strong and removable joint. They are useful because the maze borders should not move while the bot is moving.
-
-They also allow easy adjustment if the border position needs to be changed during testing. Nuts and screws are better than permanent fixing methods because they allow easy removal, repair and modification.
+They provide a strong and removable joint. They also allow easy adjustment if the border position needs to be changed during testing.
 
 Stainless steel can be used as an alternate material. It gives better strength, corrosion resistance and can reduce embodied energy by around 66.6%.
 
-** 8.10 Electronic and Control Components Used
+*** 8.17.5 Bot and Electronic Components
 
-The project also uses electronic components for control and automation. These components are reusable and are not included in the above embodied energy table because their embodied energy calculation requires separate electronic life-cycle data.
+The bot and electronic components include the 2WD car kit, BO motors, ESP32 boards, L298N motor driver, ultrasonic sensor, SG90 servo motors, breadboard, jumper wires, 12V power bank and external 5V adapter.
 
-| Component / Tool | Purpose |
+These components are selected because they are affordable, reusable and suitable for student robotics projects. Although electronics have higher embodied energy than simple structural materials, they can be reused in future projects, which reduces electronic waste.
+
+---
+
+** 8.18 Working Related to Sustainability
+
+The Zombie Maze Bot uses a 2WD car kit for bot movement. The bot contains BO motors, ESP32, L298N motor driver, ultrasonic sensor, connecting wires and a 12V power bank.
+
+The bot is controlled using a mobile phone. The ESP32 creates an IP address webpage, and the user opens this webpage in the mobile browser. The webpage contains buttons to control the bot movement.
+
+The maze section uses another ESP32, breadboard, jumper wires and three SG90 servo motors. The maze ESP32 is powered by the laptop, and the servo motors are powered using an external 5V adapter.
+
+The servo motors are used to open zombie gates. The gate opens only when the user wins the game played on the laptop. The laptop sends a signal to the maze ESP32, and the ESP32 rotates the servo motor to open the zombie gate.
+
+An electric glue gun is used only as an assembly tool for fixing lightweight support parts. Since it is reusable, it is not included in the consumable embodied energy table.
+
+---
+
+** 8.19 Sustainability Improvement Methods
+
+| Sl.No | Improvement Method | Environmental Benefit |
 |-
-| 2WD car kit | Main bot body and movement platform |
-| ESP32 for bot control | Controls bot movement using mobile IP webpage |
-| ESP32 for maze and servo control | Controls zombie gate servo motors |
-| L298N motor driver | Controls BO motors |
-| BO motors | Used for bot movement |
-| 12V power bank | Powers the bot section |
-| Ultrasonic sensor | Detects obstacle or zombie in front of bot |
-| 3 SG90 servo motors | Opens the zombie gates |
-| Breadboard | Used for temporary circuit connections |
-| Jumper wires | Used for circuit connections |
-| Connecting wires | Used for power and signal connections |
-| Laptop | Used for running the game |
-| Mobile phone | Used for controlling the bot |
-| External 5V adapter | Powers the SG90 servo motors |
-| Electric glue gun | Used as an assembly tool |
+| 1 | Use corkboard instead of foam board | Reduces embodied energy of maze structure |
+| 2 | Use recycled steel clips and screws | Reduces metal material impact |
+| 3 | Reuse ESP32 boards and sensors | Reduces electronic waste |
+| 4 | Reuse BO motors and motor driver | Reduces electronic and mechanical waste |
+| 5 | Use rechargeable power bank | Reduces disposable battery usage |
+| 6 | Use modular wiring | Allows easy repair and reuse |
+| 7 | Use lightweight maze materials | Reduces material consumption |
+| 8 | Use external stable adapter for servos | Prevents component damage and increases life |
+| 9 | Design detachable zombie gates | Allows repair and replacement without rebuilding the maze |
+| 10 | Store components safely after project | Allows reuse in future projects |
 
-** 8.11 Working Related to Sustainability
+---
 
-Our Zombie Maze Bot uses a 2WD car kit for the bot. The bot contains an ESP32, L298N motor driver, BO motors, ultrasonic sensor, connecting wires and a 12V power bank.
+** 8.20 Environmental Benefit
 
-The bot is controlled using a mobile phone. The ESP32 creates an IP address, and the user opens this IP address on the mobile browser. A webpage appears with control buttons, and the user can control the bot movement.
+The complete Zombie Maze Bot project uses both mechanical and electronic materials. The maze structure has low embodied energy because it uses lightweight foam board and small support materials.
 
-The maze section has another ESP32, breadboard, jumper wires and three SG90 servo motors. The maze ESP32 is powered by the laptop, and the servo motors are powered using an external 5V adapter.
-
-The servo motors are used to open the zombie gates. The zombie gate opens only when the user wins the game played on the laptop. The laptop sends a signal to the maze ESP32, and the ESP32 rotates the servo motor. Then the zombie gate opens and the bot continues moving through the maze.
-
-An electric glue gun is used only as an assembly tool for fixing stands and lightweight support parts. Since it is a reusable tool, it is not included in the consumable material embodied energy table.
-
-** 8.12 Environmental Benefit
-
-By using alternate materials such as corkboard, aluminum, stainless steel and recycled steel, the total embodied energy can be reduced.
+The bot and electronic components have higher embodied energy because electronic boards, motors and batteries require more energy during manufacturing. Therefore, reusing components like ESP32 boards, motors, power bank, breadboard and jumper wires is important for improving sustainability.
 
 | Description | Value |
 |-
-| Total embodied energy of selected structural materials | 1.543002 MJ |
-| Embodied energy reduction using alternate materials | Approximately 38% |
+| Maze structural embodied energy | 1.543002 MJ |
+| Bot and electronics embodied energy | 249.350 MJ |
+| Complete project embodied energy | 250.893002 MJ |
 
-This shows that proper material selection plays an important role in reducing the environmental impact of the Zombie Maze Bot project.
+The use of alternate materials such as corkboard, aluminum, stainless steel and recycled steel can reduce the environmental impact of the maze structure. The reuse of electronic components can reduce electronic waste and improve overall sustainability.
 
-** 8.13 Conclusion
+---
 
-The Zombie Maze Bot project uses foam board, nylon rods, L-shape steel clips, nuts and screws for the mechanical maze structure. These materials are lightweight, affordable and easy to assemble.
+** 8.21 Conclusion
 
-The project uses a 2WD car kit, ESP32, L298N motor driver, BO motors, ultrasonic sensor and 12V power bank for bot movement. The bot is controlled through a mobile phone using the ESP32 IP address webpage.
+The sustainability calculation shows that the complete Zombie Maze Bot project has an approximate embodied energy of 250.893002 MJ.
 
-The maze uses another ESP32, three SG90 servo motors and a laptop-based game system for opening the zombie gates.
+The maze structure contributes only 1.543002 MJ because foam board, nylon rods, clips and screws are lightweight materials. However, the bot and electronic components contribute more embodied energy because they include ESP32 boards, BO motors, L298N motor driver, ultrasonic sensor, SG90 servo motors, power bank and adapter.
 
-This project combines robotics, M2M communication, web-based control, game interaction, servo automation and mechanical design. By using suitable alternate materials, the embodied energy of the project can be reduced by around 38%.
+The project can be made more sustainable by using recycled materials, reusing electronic components, using a rechargeable power source and designing the structure in a modular way so that parts can be repaired or reused in future projects.
+
+Therefore, the Zombie Maze Bot project is not only an interactive robotics and M2M communication project, but also a project that can demonstrate sustainable material selection, reuse of electronics and low-cost engineering design.
