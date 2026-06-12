@@ -1,0 +1,8 @@
+   *Team information*                                           
+     
+|SL NO.|Name|Roll No|USN|
+|1.|ADITYA Y S |816|01FE25BCI016|
+|2.|MADHUPREETA K RAO |843|01FE25BCI024|
+|3.|SAHITH |827|01FE25BCI046|
+|4.|NIHAL |842|01FE25BCI083|
+|5.|SHARATH |828|01FE25BCI047|      
