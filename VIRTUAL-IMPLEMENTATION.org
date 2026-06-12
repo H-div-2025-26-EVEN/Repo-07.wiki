@@ -1,0 +1,44 @@
+* 6.1 2D Sketches of all parts
+Chasis
+
+[[<img width="600" height="500" alt="chasis 2d" src="https://github.com/user-attachments/assets/093e4dd1-8633-435e-8d3a-4974f87e7f9e" />]]
+
+Maze
+
+[[<img width="600" height="500" alt="maze 2d" src="https://github.com/user-attachments/assets/860a16f4-3685-4483-9295-34cd17340065" />]]
+
+Ultrasonic sensor
+
+[[<img width="600" height="500" alt="Ultrasonic 2d" src="https://github.com/user-attachments/assets/896abd9f-feba-42a0-a083-7f8bbe24cd8c" />]]
+
+ESP32
+
+[[<img width="600" height="500" alt="ESP32 2D" src="https://github.com/user-attachments/assets/2df40429-f418-42ab-9bfc-7a3744595116" />]]
+
+Motor Drive
+
+[[<img width="600" height="500" alt="motor drive" src="https://github.com/user-attachments/assets/74ad768f-bb1b-4fbb-9c9d-a28a2a9c9b01" />]]
+
+[[<img width="600" height="500" alt="dc 2d sketch" src="https://github.com/user-attachments/assets/0ae0ec38-091c-49a2-9e09-1f05bb47cd09" />]]
+
+* 6.2 3D Modelling 
+
+[[<img width="650" height="375" alt="image" src="https://github.com/user-attachments/assets/ba2a6c62-eee3-4441-85b8-d65409ce8ff5" />]]
+[[<img width="650" height="375" alt="image" src="https://github.com/user-attachments/assets/945caa68-160c-4a34-b671-c306a1dc8f58" />]]
+[[<img width="650" height="375" alt="image" src="https://github.com/user-attachments/assets/6c618f6d-ca5b-43fc-a56d-87f59c542179" />]]
+[[<img width="650" height="375" alt="image" src="https://github.com/user-attachments/assets/dd5dda40-9763-4065-be85-31c8473a8e68" />]]
+[[<img width="650" height="375" alt="image" src="https://github.com/user-attachments/assets/ae1af524-46f5-4482-87c8-514b5f53a02e" />]]
+
+* 6.3 Circuit Diagram
+
+[[<img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/030471e9-d7d0-4abe-abb2-7c369c758cfe" />]]
+[[<img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/b657946f-a5f0-434c-8e95-f61038075d99" />]]
+
+* 6.4 Flowchart
+
+[[<img width="400" height="800" alt="image" src="https://github.com/user-attachments/assets/f9c73c6f-f428-4867-b375-cbb19c89b812" />]]
+
+* 6.5 Bill of Materials
+
+[[<img width="890" height="783" alt="image" src="https://github.com/user-attachments/assets/eeb8a935-c167-4144-bf2d-cd11b0f91f5b" />]]
+[[<img width="890" height="783" alt="image" src="https://github.com/user-attachments/assets/352913da-adad-46d8-a439-233b2faa4eae" />]]
