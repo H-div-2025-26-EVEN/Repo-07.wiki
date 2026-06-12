@@ -1,0 +1,40 @@
+* PUGH CHART
+
+Write PUGH chart for the 5 alternative designs shown in figures
+|Design Objectives |Weights |Design 1 |Design 2 |Design 3 |Design 4 |Design 5 |
+|Safety |9|0|0|0|+|+|
+|Ease of use|7|0|0|0|+|+|
+|Portability |5|0|0|+|0|0|
+|Use of Standard parts|6|0|0|0|0|+|
+|Cost|6|-|0|0|0|+|
+|Score (+) ||-6|0|5|16|28|
+|Total|||||||
+
+** 5.1 Justification for score given
+
+|Design No.|Objective|Score Allocated|Justification for the score|
+|1|Safety|0|Uses camera detection and voice alert similar to the baseline concept, so safety performance is comparable.|
+||Ease of use|0|Voice alerts provide clear warnings but system complexity remains moderate|
+||Portability|0|Raspberry Pi and camera system give average portability|
+||Use of standard|0|Uses commonly available components like Raspberry Pi and Bluetooth.|
+||Cost|-|Raspberry Pi and camera modules increase system cost|
+|2|Ease of use|0|Similar user interaction as Design 1.|
+||Safety|0|Camera detection with cellular communication provides similar safety capability as the reference design.|
+||Portability|0|Similar hardware complexity as Design 1, so portability is comparable.|
+||Use of standard|0|Cellular modules are standard but require additional configuration|
+||Cost|0|Cellular communication modules add cost but remain moderate|
+|3|Safety|0|Image processing and DSRC communication provide reliable detection, but overall safety level remains comparable.|
+||ease of use|0|Dashboard message requires interpretation but does not significantly change usability|
+||use of standard|0|DSRC communication is specialized but still within standard automotive technology|
+||Portability|+|Uses efficient communication and compact processing, making the design slightly more portable.|
+||Cost|0|Image processing systems increase cost slightly but remain comparable|
+|4|Safety|+|Radar distance measurement is more reliable in different lighting and weather conditions, improving safety|
+||Ease of use|+|Dashboard alerts give clear visual information to the driver, improving usability.|
+||Use of standard|0|Radar modules and Arduino are widely available components.|
+||Portability|0|Radar modules and Arduino create moderate hardware size similar to the baseline|
+||Cost|0|Radar sensors are moderately priced|
+|5|Safety|+|ESP32 and ultrasonic sensor are compact, but overall prototype size remains similar to other concepts|
+||Ease of use|0|LED warning lights provide simple and quick visual indication, making the system very easy to understand.|
+||Use of standard|+|ESP32, ultrasonic sensor, and LEDs are inexpensive and widely used standard components|
+||Portability|+|ESP32 and ultrasonic sensor are compact, but overall prototype size remains similar to other concepts.|
+||Cost|+|Ultrasonic sensors, ESP32, and LEDs are low-cost components, making the design the most economical|
