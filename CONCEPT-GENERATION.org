@@ -1,0 +1,58 @@
+** 4.1 ESTABLISHING FUNCTIONS
+Table 1: List of all identified functions
+
+|SL NO |FUNCTIONS|
+|1 | Sense nearby vehicle|
+|2|Measure distance between vehicles|
+|3|Detect driver lane change request|
+|4|Send detection data to controller|
+|5|Process vehicle data|
+|6|Check safety condition|
+|7|Transmit vehicle status|
+|8|Receive nearby vehicle data|
+|9|Analyze collision risk|
+|10|Generate warning signal|
+|11|Activate LED warning|
+|12|Indicate safe/unsafe condition|
+
+** 4.2 FUNCTION TREE
+
+[[<img width="470" height="730" alt="image" src="https://github.com/user-attachments/assets/697dc13b-7023-43f2-aabc-510316d88620" />]]
+
+Function Clustering
+
+[[<img width="535" height="735" alt="image" src="https://github.com/user-attachments/assets/4c4da257-740d-4a31-ac3e-796cc83c4e8d" />]]
+
+** Subsystem Identified
+
+1)Detection
+
+2)Communication
+
+3)Alerting
+
+** 4.3 MORPHOLOGICAL CHART
+
+[[<img width="810" height="453" alt="image" src="https://github.com/user-attachments/assets/cd63c815-f35e-4cae-b7ef-04851242b1b8" />]]
+
+** 4.4 GENERATED CONCEPTS
+
+DESIGN 1:       
+                                            
+[[<img width="700" height="604" alt="image" src="https://github.com/user-attachments/assets/27b8e173-e8d1-4889-a5f1-076a947c1aa3" />]]
+
+DESIGN 2:
+
+[[<img width="740" height="623" alt="image" src="https://github.com/user-attachments/assets/4b44d7fd-032b-4327-a741-d6728c3fced4" />]]
+
+DESIGN 3:
+
+[[<img width="706" height="554" alt="image" src="https://github.com/user-attachments/assets/1f304af1-f886-4cc7-99b4-d84238c5a458" />]]
+
+DESIGN 4:
+
+[[<img width="780" height="561" alt="image" src="https://github.com/user-attachments/assets/e3490a84-1e00-41d3-9d09-cc2a0e24c538" />]]
+
+DESIGN 5:
+
+[[<img width="780" height="588" alt="image" src="https://github.com/user-attachments/assets/a66f5585-b45c-4266-b435-a061616b56cf" />]]
